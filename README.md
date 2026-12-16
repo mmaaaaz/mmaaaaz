@@ -1,8 +1,4 @@
-<div align="right">
-
-![views](https://komarev.com/ghpvc/?username=mmaaaaz&label=views&color=6e7681&style=flat-square)
-
-</div>
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=mmaaaaz&label=PROFILE+VIEWS&color=ff5c5c&style=for-the-badge&abbreviated=true" alt="mmaaaaz" /> </p>
 
 # Muhammad Maaz Uddin
 
